@@ -1,3 +1,8 @@
+# AI BIO 1.5.2
+
+- **`/aibio testimonials` asks people to vouch for you.** It drafts a short message with your vouch link. They write a few words at that link,
+  and you choose what shows on your profile.
+
 # AI BIO 1.5.1
 
 - **New: `/aibio invite`.** Tell it a friend's name. It looks if their name is still open at aibio.site, then writes the message for you to

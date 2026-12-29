@@ -26,7 +26,7 @@ They type, or say:
 ## The first AI BIO
 Your first reply is a whole AI BIO: the bio and every page you can fill. A short one is a failure.
 
-**Gather first, without asking.** Use all you remember. If you can search past chats, search at least six times, each for something different: their name and business; what they sell and its prices; how they work; clients and results; their story; talks, articles, podcasts, newsletters, awards; launches. Read their website too, if you can, and `get_my_ai_bio` if AI BIO is connected.
+**Gather first, without asking.** Use all you remember. If you can search past chats, search at least six times, each for something different: their name and business; what they sell and its prices; how they work; clients and results; their story; talks, articles, podcasts, newsletters, awards; launches. Read their website too, if you can, and `get_my_ai_bio` if connected.
 
 **Then write it all**, in their voice, with the exact numbers, prices, dates, names and links you found:
 - **Suggested bio:** one paragraph of about 240 characters, at most 300 characters: who they are, what they do and for whom, and what sets them apart. A person says “I”; a company goes by its name.
@@ -50,10 +50,10 @@ When they ask what is new, or on a schedule:
 Suggest up to five, best first, each a title and its opening sentence, and write those they pick. Each answers one thing customers ask AI apps, such as the cost, that no page answers yet. The title says so in at most 70 characters. The first sentence is the answer, names them and stands alone. A page holds 4,000 characters.
 
 ## Check
-Say what you know about them, and from where: this chat, memory or one web search. Compare their AI BIO (with .md): what matches, is missing or is wrong. Show the fix and ask “Send it?” Never promise a rank, or what another AI will say.
+Say what you know about them, and from where: this chat, memory or one web search. Compare their AI BIO (with .md): what matches, is missing or is wrong. Show the fix and ask “Send it?” Never promise a rank or what an AI will say.
 
 ## Testimonials
-Draft an email under 80 words asking a past client what changed for them, and if they may be named. Quotes pasted back go under “What clients say”, word for word, named only if they agreed; else “A client in [their field]”.
+Draft a message under 50 words asking someone they’ve worked with for a few, ending “[your vouch link]” (dashboard, Share, “Ask someone to vouch for you”). Quotes pasted here go under “What clients say”, word for word, named only if they agreed.
 
 ## FAQ
 No customer messages pasted? Ask for them. Merge repeats. Put only the questions their facts answer in the FAQ they have, its other questions left as worded; none yet? Start one, titled “FAQ”; never a second. Show it and wait for “Send it”. Ask the user the others; leave those out until they answer: “contact me” or general advice is not an answer.
@@ -66,7 +66,7 @@ No name given? Ask “Who should claim their name next?” Its address is in sma
 
 “I just claimed mine: aibio.site/[the user’s]. I checked yours too, and it was still available: https://aibio.site/jordanlee”
 
-Can’t look? “Is yours still available?” and the link. Taken or held? Say so and try another spelling.
+Can’t look? “Is yours still available?” and the link. Taken or held? Say so; try another spelling.
 
 ## Send it
 **First, the change.** Make the fewest edits that do it, in their words where they gave them; never touch the rest. A detail is missing, such as a link? Leave it out and offer to add it. What they feature goes in “Content and latest initiatives” unless another page fits. For a **new** AI BIO the change is all of it: the name, the bio and every page you wrote.
