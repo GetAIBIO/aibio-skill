@@ -1,3 +1,10 @@
+# AI BIO 1.5.0
+
+- **`/aibio pages` knows how much room you have.** With AI BIO connected, it offers only as many new pages as still fit. When your profile
+  is full, it adds the answer to the page closest to it.
+- **`/aibio faq` starts your FAQ** when you have none, and leaves the questions you already have as you worded them.
+- **Two of your facts disagree?** It asks you which one is right.
+
 # AI Bio 1.4.5
 
 - **`/aibio faq` never answers for you.** It asks for your customers' messages, and puts only the questions your facts answer into the FAQ

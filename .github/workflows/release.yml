@@ -40,9 +40,9 @@ jobs:
           git diff --exit-code AI-Bio-instructions.md || { echo "AI-Bio-instructions.md is not the build of this commit"; exit 1; }
           cp dist/ai-bio.zip "dist/ai-bio-$V.zip"
           cp AI-Bio-instructions.md dist/
-          awk -v h="# AI Bio $V" '$0 == h {on = 1; next} on && /^# / {exit} on' RELEASE-NOTES.md | sed '/./,$!d' > notes.md
-          [ -s notes.md ] || { echo "RELEASE-NOTES.md has no section \"# AI Bio $V\""; exit 1; }
-          printf '\nClaim your AI Bio at https://aibio.site\n' >> notes.md
+          awk -v h="# AI BIO $V" '$0 == h {on = 1; next} on && /^# / {exit} on' RELEASE-NOTES.md | sed '/./,$!d' > notes.md
+          [ -s notes.md ] || { echo "RELEASE-NOTES.md has no section \"# AI BIO $V\""; exit 1; }
+          printf '\nClaim your AI BIO at https://aibio.site\n' >> notes.md
 
       - name: Tag and publish it
         if: steps.v.outputs.new == 'yes'
@@ -50,4 +50,4 @@ jobs:
           V: ${{ steps.v.outputs.version }}
         run: |
           gh release create "v$V" dist/ai-bio.zip "dist/ai-bio-$V.zip" dist/AI-Bio-instructions.md \
-            --target "$GITHUB_SHA" --title "AI Bio $V" --notes-file notes.md --latest
+            --target "$GITHUB_SHA" --title "AI BIO $V" --notes-file notes.md --latest

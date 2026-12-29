@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "aibio-skill",
-  "description": "AI Bio by Brian MacDonald",
+  "description": "AI BIO by Brian MacDonald",
   "owner": {
     "name": "Brian MacDonald",
     "url": "https://github.com/bmacbuilds"
@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "aibio",
-      "description": "A free skill provided by AI Bio that acts as your personal Brand Manager. The skill looks for creative ways to answer the questions that your future customers ask, creates knowledge base pages and distributes your brand across the Internet for human and AI agent visibility, with the goal of getting more recommendations and leads from ChatGPT.",
+      "description": "A free skill provided by AI BIO that acts as your personal Brand Manager. The skill looks for creative ways to answer the questions that your future customers ask, creates knowledge base pages and distributes your brand across the Internet for human and AI agent visibility, with the goal of getting more recommendations and leads from ChatGPT.",
       "source": "./",
       "category": "productivity",
       "homepage": "https://github.com/bmacbuilds/aibio-skill"

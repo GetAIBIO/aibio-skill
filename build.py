@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds AI Bio's other form from the skill, and checks both.
+"""Builds AI BIO's other form from the skill, and checks both.
 
     python3 build.py [OUT]
 
@@ -20,15 +20,15 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 SKILL = HERE / "skills" / "aibio"
 FORM = HERE / "AI-Bio-instructions.md"
-ACTIVATE = "Follow these AI Bio instructions now. If I asked for nothing else, write my AI Bio.\n\n"
+ACTIVATE = "Follow these AI BIO instructions now. If I asked for nothing else, write my AI BIO.\n\n"
 MOST = 10000             # characters
 DESCRIPTION_MOST = 1024  # characters: the Agent Skills specification
 FIELDS = {"name", "description"}  # the only front matter Claude's Skills upload takes from us
 # What the skill must say: each is a way in, or the person's part in it.
 MUST = ("propose_change", "get_my_ai_bio", "enabled_ops", "source_rev", "https://aibio.site/account#import",
-        "ai_bio_change", "at most 300 characters", "Only they publish")
+        "ai_bio_change", "at most 300 characters", "Only they publish", "`limits`", "Never name a plan", "4,000 characters")
 # What no file here may tell anyone: updates don't go by email (Brian, 12-20), and the AI never saves or publishes.
-NEVER = ("publish@", "save_draft", "mcp.aibio.site")
+NEVER = ("publish@", "save_draft", "mcp.aibio.site", "AI Bio", "raw.githubusercontent.com/bmacbuilds/aibio-skill/main")
 
 
 def parts() -> tuple[dict[str, str], str]:
