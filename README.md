@@ -1,4 +1,4 @@
-# AI BIO
+# AI BIO Skill for ChatGPT and Claude
 
 A free skill provided by AI BIO that acts as your personal Brand Manager. The skill looks for creative ways to answer the questions that your future customers ask, creates knowledge base pages and distributes your brand across the Internet for human and AI agent visibility, with the goal of getting more recommendations and leads from ChatGPT.
 
@@ -56,3 +56,15 @@ AI BIO is one skill, `/aibio`. The word after it picks the job, or just say it i
 | `/aibio spread` | Drafts the profiles and posts that carry your AI BIO to where people look. You post them. |
 | `/aibio invite` | Checks if a friend’s name is still open and writes the message that sends them to it. You send it. |
 | `/aibio send` | Sends your change to AI BIO, where you approve it. |
+
+## Questions people ask
+
+**What is an AI BIO?** A free public page at aibio.site/yourname that ChatGPT and other AI can read to find you, cite you and recommend you.
+
+**How do I get ChatGPT to know who I am?** Give it one clear page to read. This skill writes yours from what your AI already knows about you, and you approve it before it goes live.
+
+**Will ChatGPT recommend me?** Nobody can promise that. An AI BIO gives it clear, current facts about you to find and cite.
+
+**Is it free?** Yes. The skill is free and open source, and you can claim your name free at https://aibio.site.
+
+**Which AI apps does it work in?** ChatGPT, Claude and any AI app that opens links. In others, paste its instructions into the chat.
