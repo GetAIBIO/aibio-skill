@@ -12,7 +12,7 @@ Claim your AI BIO free: https://aibio.site
 4. **Write pages that answer what my customers ask.**
 5. **Show me what AI BIO can do.**
 
-Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/aibio-skill/v1.5.0/AI-Bio-instructions.md
+Its instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/aibio-skill/v1.5.1/AI-Bio-instructions.md
 
 **To start it in ChatGPT, Claude or any AI app that opens links,** paste this: "Start the AI BIO skill: https://github.com/bmacbuilds/aibio-skill". The app opens the instructions above and works from them in that same chat. There is nothing to import or install first.
 
@@ -54,4 +54,5 @@ AI BIO is one skill, `/aibio`. The word after it picks the job, or just say it i
 | `/aibio testimonials` | Drafts the email that asks a past client for a quote, then adds the quotes you confirm. |
 | `/aibio faq` | Turns the questions in your customers’ emails into your FAQ. |
 | `/aibio spread` | Drafts the profiles and posts that carry your AI BIO to where people look. You post them. |
+| `/aibio invite` | Checks if a friend’s name is still open and writes the message that sends them to it. You send it. |
 | `/aibio send` | Sends your change to AI BIO, where you approve it. |

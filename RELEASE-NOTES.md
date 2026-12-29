@@ -1,3 +1,8 @@
+# AI BIO 1.5.1
+
+- **New: `/aibio invite`.** Tell it a friend's name. It looks if their name is still open at aibio.site, then writes the message for you to
+  send, with a link that opens on their own name.
+
 # AI BIO 1.5.0
 
 - **`/aibio pages` knows how much room you have.** With AI BIO connected, it offers only as many new pages as still fit. When your profile
