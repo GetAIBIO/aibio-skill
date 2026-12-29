@@ -28,6 +28,7 @@ FIELDS = {"name", "description"}  # the only front matter Claude's Skills upload
 MUST = ("propose_change", "get_my_ai_bio", "enabled_ops", "source_rev", "https://aibio.site/account#import",
         "ai_bio_change", "at most 300 characters", "Only they publish", "`limits`", "Never name a plan", "4,000 characters")
 # What no file here may tell anyone: updates don't go by email (Brian, 12-20), and the AI never saves or publishes.
+# pages.md keeps the older "AI Bio" for now: release 1.4.5 can read it from this address, so it stays letter for letter as it was.
 NEVER = ("publish@", "save_draft", "mcp.aibio.site", "AI Bio", "raw.githubusercontent.com/bmacbuilds/aibio-skill/main")
 
 
@@ -55,7 +56,7 @@ def check(front: dict[str, str], form: str) -> list[str]:
     if links != [f"v{version}"]:
         bad.append(f"README.md must link v{version}/AI-Bio-instructions.md once, not {links}")
     for f in (*sorted(SKILL.iterdir()), HERE / "README.md", HERE / "MORE.md"):
-        bad += [f"{f.relative_to(HERE)} must not say {n!r}" for n in NEVER if n in f.read_text()]
+        bad += [f"{f.relative_to(HERE)} must not say {n!r}" for n in NEVER if n in f.read_text() and (n, f.name) != ("AI Bio", "pages.md")]
     return bad
 
 

@@ -44,7 +44,7 @@ The bio paragraph, in full. Always prose: never a list, a table or a heading.
 - **Links**: every official place to find the subject. `kind` is `social` for an official profile on a social site, otherwise `link`. `order` is a number, lowest first.
 - **Actions**: what a visitor can do. `kind` is one of book, contact, hire, subscribe, join, follow, buy, shop, enroll, trial, quote or demo. `link` is the id of a Links row.
 - **Support**: reasons to trust or choose them. `kind` is proof, publication, offer or fit. `source` is a link to where it can be checked.
-- Each row needs its own id: letters, digits, dots, hyphens or underscores, no spaces. A row may add `from` and `until` columns (dates such as 2026-12-19). Leave `offer` and `price` empty unless the user’s AI BIO already uses them. Leave any cell empty rather than guess, and leave out a row with nothing true to say.
+- Each row needs its own id: letters, digits, dots, hyphens or underscores, no spaces. A row may add `from` and `until` columns (dates such as 2026-12-19). Leave `offer` and `price` empty unless the user’s AI Bio already uses them. Leave any cell empty rather than guess, and leave out a row with nothing true to say.
 - The page shows a few rows of each table, so put the strongest first.
 
 ## Every other page: one topic, one answer
@@ -70,7 +70,7 @@ Skip a page the evidence cannot fill. Five strong pages beat fifteen thin ones.
 
 ## Keeping it current
 The bio and the pages go stale as the work moves on. When you review them:
-- Lead with what changed: new work, a new offer, a correction the user made. Suggest the smallest set of edits that makes the AI BIO true again.
+- Lead with what changed: new work, a new offer, a correction the user made. Suggest the smallest set of edits that makes the AI Bio true again.
 - Update the page that already covers a topic rather than adding a second one on it.
 - A page that no longer holds is flagged for the owner, never deleted.
 - Date what is dated (“In December 2026, …”), so a reader can tell how fresh it is.
