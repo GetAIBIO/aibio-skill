@@ -2,13 +2,13 @@
   "name": "aibio",
   "displayName": "AI BIO",
   "description": "Turns what your AI already knows about your work into pages that answer what customers ask ChatGPT, then keeps them current on your AI BIO, the profile AI apps can read, search and cite. Includes a visibility check, FAQs, vouch requests and matching social profiles. You approve every change. Free to draft without an account.",
-  "version": "1.5.3",
+  "version": "1.5.4",
   "author": {
-    "name": "Brian MacDonald",
-    "url": "https://github.com/bmacbuilds"
+    "name": "AI BIO",
+    "url": "https://github.com/getaibio"
   },
   "homepage": "https://aibio.site",
-  "repository": "https://github.com/bmacbuilds/aibio-skill",
+  "repository": "https://github.com/getaibio/aibio-skill",
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [

@@ -1,3 +1,9 @@
+# AI BIO 1.5.4
+
+- **A new home.** The skill now lives in AI BIO’s own GitHub organization, https://github.com/getaibio. Old links forward here.
+- **Your first draft has everything a visitor needs:** a headline, your city, one main button and a list of your links, with email and phone if they are public. It never guesses an address.
+- **A longer bio stays whole.** If your bio is longer than 300 characters, the skill never shortens it unless you ask.
+
 # AI BIO 1.5.3
 
 - **Pages fit your work.** Titles come from what your customers ask before they buy, in their words, instead of the same five headings for everyone. The first sentence of each page is an answer an AI app can quote.

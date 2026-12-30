@@ -11,19 +11,19 @@ It does a different job from a link in bio or a website builder. A link page sen
 Paste this message into a chat that can open links. If the chat is new, add a few sentences about your work.
 
 ```text
-Start the AI BIO skill from https://github.com/bmacbuilds/aibio-skill
+Start the AI BIO skill from https://github.com/getaibio/aibio-skill
 Read the linked instructions. Use /aibio to draft my bio and pages from the professional facts I’ve shared. Show me the draft here.
 ```
 
-The instructions, in one plain text file: https://raw.githubusercontent.com/bmacbuilds/aibio-skill/v1.5.3/AI-Bio-instructions.md
+The instructions, in one plain text file: https://raw.githubusercontent.com/getaibio/aibio-skill/v1.5.4/AI-Bio-instructions.md
 
 If the assistant summarizes this page or can’t read the link, open that file yourself. Copy all of it into the chat and add a few facts about your work in the same message.
 
 Once the skill is loaded, type `/aibio` or ask in your own words. The instructions teach your assistant what the shortcut means in that chat. To keep it installed, use one of these. For other apps and connected accounts, see [setup and publishing](./MORE.md).
 
 ```text
-Claude Code:       /plugin install aibio --marketplace bmacbuilds/aibio-skill
-Other AI agents:   npx skills add bmacbuilds/aibio-skill
+Claude Code:       /plugin install aibio --marketplace getaibio/aibio-skill
+Other AI agents:   npx skills add getaibio/aibio-skill
 ```
 
 ## 🧠 How it helps you get found by AI
@@ -45,7 +45,7 @@ On paid AI BIO plans, a Business Agent also writes answers to customers’ quest
 
 ## 💬 What you get
 
-A bio of up to 300 characters and up to five pages, depending on the facts you provide. If your assistant knows very little, start with a few sentences. If it knows nothing useful yet, it will ask for one piece of context.
+A headline, a bio of up to 300 characters, a main button, your links and up to five pages, depending on the facts you provide. A list of links counts as one of the five. If your assistant knows very little, start with a few sentences. If it knows nothing useful yet, it will ask for one piece of context.
 
 ### Try this fictional example
 
@@ -128,10 +128,10 @@ The [skill source](./skills/aibio/SKILL.md) drives both the installable package 
 python3 build.py dist
 ```
 
-Commit the regenerated instructions with the source. Keep the generated ZIP out of Git. See [release notes](./RELEASE-NOTES.md) and [downloads](https://github.com/bmacbuilds/aibio-skill/releases).
+Commit the regenerated instructions with the source. Keep the generated ZIP out of Git. See [release notes](./RELEASE-NOTES.md) and [downloads](https://github.com/getaibio/aibio-skill/releases).
 
-Found a problem? [Open an issue](https://github.com/bmacbuilds/aibio-skill/issues) with the app, version, a fictional input and the result you expected. Please leave customer data out of reports. Pull requests are welcome.
+Found a problem? [Open an issue](https://github.com/getaibio/aibio-skill/issues) with the app, version, a fictional input and the result you expected. Please leave customer data out of reports. Pull requests are welcome.
 
 See the other [free AI skills from AI BIO](https://aibio.site/skills).
 
-Built by [Brian MacDonald](https://github.com/bmacbuilds), founder of [AI BIO](https://aibio.site/). Released under the [MIT License](./LICENSE).
+This is the official skill of [AI BIO](https://aibio.site/), made and maintained by AI BIO and its founder, [Brian MacDonald](https://aibio.site/brianmacdonald). Released under the [MIT License](./LICENSE).

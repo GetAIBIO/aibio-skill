@@ -29,7 +29,8 @@ MUST = ("propose_change", "get_my_ai_bio", "enabled_ops", "source_rev", "https:/
         "ai_bio_change", "at most 300 characters", "Only they publish", "`limits`", "Never name a plan", "4,000 characters")
 # What no file here may tell anyone: updates don't go by email (Brian, 12-20), and the AI never saves or publishes.
 # pages.md keeps the older "AI Bio" for now: release 1.4.5 can read it from this address, so it stays letter for letter as it was.
-NEVER = ("publish@", "save_draft", "mcp.aibio.site", "AI Bio", "raw.githubusercontent.com/bmacbuilds/aibio-skill/main")
+NEVER = ("publish@", "save_draft", "mcp.aibio.site", "AI Bio", "raw.githubusercontent.com/getaibio/aibio-skill/main",
+         "bmacbuilds/aibio-skill")  # its home until 1.5.3; GitHub forwards the old address
 
 
 def parts() -> tuple[dict[str, str], str]:

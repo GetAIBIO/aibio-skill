@@ -7,13 +7,13 @@ You can write a first draft before registering anywhere. See the [quick start an
 | Where you work | How to start | What to check |
 | --- | --- | --- |
 | ChatGPT, Claude, Gemini, Perplexity or another assistant that accepts long messages | Open the [instruction file](./AI-Bio-instructions.md). Paste its contents with your request. If the app can read repository links, you can also try the README prompt. | Ask for `/aibio help`. A summary of the repository means the skill has not started. Use a fresh chat and the full file. If the app cuts off the text, try a supported file upload or the website prompt. |
-| Claude on the web, desktop or phone | In Customize, Plugins, choose Add marketplace and enter `bmacbuilds/aibio-skill`. Turn on Sync automatically, then add **AI BIO**. | Sync automatically brings each new version. The skill and an AI BIO connection are separate. |
-| An assistant that accepts an uploaded skill | Get the matching `ai-bio.zip` from [releases](https://github.com/bmacbuilds/aibio-skill/releases) and follow the host’s skill upload process. | Check that AI BIO is enabled. A ZIP installs instructions. An account connection is separate. |
+| Claude on the web, desktop or phone | In Customize, Plugins, choose Add marketplace and enter `getaibio/aibio-skill`. Turn on Sync automatically, then add **AI BIO**. | Sync automatically brings each new version. The skill and an AI BIO connection are separate. |
+| An assistant that accepts an uploaded skill | Get the matching `ai-bio.zip` from [releases](https://github.com/getaibio/aibio-skill/releases) and follow the host’s skill upload process. | Check that AI BIO is enabled. A ZIP installs instructions. An account connection is separate. |
 | Claude Code with marketplace support | Run the two commands below, then check the list of installed skills. | Use the name the host displays. A plugin can namespace its skills, for example `/aibio:aibio`. |
 | The separate website prompt | Start at [Build my AI BIO](https://aibio.site/import). Copy the prompt into your chat. | Bring the entire formatted answer back to that page. Inspect the preview and keep review notes out of public content. |
 
 ```text
-/plugin marketplace add bmacbuilds/aibio-skill
+/plugin marketplace add getaibio/aibio-skill
 /plugin install aibio@aibio-skill
 ```
 
