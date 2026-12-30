@@ -1,8 +1,8 @@
 {
   "name": "aibio",
   "displayName": "AI BIO",
-  "description": "A free skill provided by AI BIO that acts as your personal Brand Manager. The skill looks for creative ways to answer the questions that your future customers ask, creates knowledge base pages and distributes your brand across the Internet for human and AI agent visibility, with the goal of getting more recommendations and leads from ChatGPT.",
-  "version": "1.5.2",
+  "description": "Turns what your AI already knows about your work into pages that answer what customers ask ChatGPT, then keeps them current on your AI BIO, the profile AI apps can read, search and cite. Includes a visibility check, FAQs, vouch requests and matching social profiles. You approve every change. Free to draft without an account.",
+  "version": "1.5.3",
   "author": {
     "name": "Brian MacDonald",
     "url": "https://github.com/bmacbuilds"

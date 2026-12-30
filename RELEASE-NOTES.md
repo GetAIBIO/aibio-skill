@@ -1,3 +1,11 @@
+# AI BIO 1.5.3
+
+- **Pages fit your work.** Titles come from what your customers ask before they buy, in their words, instead of the same five headings for everyone. The first sentence of each page is an answer an AI app can quote.
+- **You and your company stay separate.** The skill writes for one person or company at a time and never moves clients, results or awards from one to the other.
+- **Your sources, your rules.** Say “Use only this” and it uses nothing else. Facts that disagree stay out until you say which is right, and its questions for you never end up on a page.
+- **Safer sending.** If the connection gives no clear answer, it checks whether the change arrived before it sends again. It never removes a page to make room.
+- **A new README** explains how AI BIO helps AI apps find, read and cite you, with a full example.
+
 # AI BIO 1.5.2
 
 - **`/aibio testimonials` asks people to vouch for you.** It drafts a short message with your vouch link. They write a few words at that link,

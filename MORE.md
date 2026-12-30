@@ -1,34 +1,37 @@
-# More about AI BIO
+# Set up the AI BIO skill
 
-To use it once, you need none of this: paste the start line from the [README](README.md) into a chat. This page is for keeping it.
+You can write a first draft before registering anywhere. See the [quick start and example](./README.md). Use only one copy of the instructions in a chat. If you saved an older copy, replace it when you update.
 
-## Add it
+## Choose a way to load the skill
 
-**Claude (web, desktop and phone):** in Customize, Plugins, choose Add marketplace and enter `bmacbuilds/aibio-skill`, turn on Sync automatically, then add **AI BIO**. Or download [ai-bio.zip](https://github.com/bmacbuilds/aibio-skill/releases/latest/download/ai-bio.zip) and upload it in Customize, Skills.
+| Where you work | How to start | What to check |
+| --- | --- | --- |
+| ChatGPT, Claude, Gemini, Perplexity or another assistant that accepts long messages | Open the [instruction file](./AI-Bio-instructions.md). Paste its contents with your request. If the app can read repository links, you can also try the README prompt. | Ask for `/aibio help`. A summary of the repository means the skill has not started. Use a fresh chat and the full file. If the app cuts off the text, try a supported file upload or the website prompt. |
+| Claude on the web, desktop or phone | In Customize, Plugins, choose Add marketplace and enter `bmacbuilds/aibio-skill`. Turn on Sync automatically, then add **AI BIO**. | Sync automatically brings each new version. The skill and an AI BIO connection are separate. |
+| An assistant that accepts an uploaded skill | Get the matching `ai-bio.zip` from [releases](https://github.com/bmacbuilds/aibio-skill/releases) and follow the host’s skill upload process. | Check that AI BIO is enabled. A ZIP installs instructions. An account connection is separate. |
+| Claude Code with marketplace support | Run the two commands below, then check the list of installed skills. | Use the name the host displays. A plugin can namespace its skills, for example `/aibio:aibio`. |
+| The separate website prompt | Start at [Build my AI BIO](https://aibio.site/import). Copy the prompt into your chat. | Bring the entire formatted answer back to that page. Inspect the preview and keep review notes out of public content. |
 
-**Claude Code:**
-
-```
+```text
 /plugin marketplace add bmacbuilds/aibio-skill
 /plugin install aibio@aibio-skill
 ```
 
-**ChatGPT, Gemini, Perplexity and any other AI app:** copy [AI-Bio-instructions.md](AI-Bio-instructions.md) and paste it into a chat. To keep it, paste that same file once into:
+To keep the skill in ChatGPT, paste the full text into the instructions of a new project. In Perplexity, use the instructions of a new Space. A saved copy may need manual updates. If a feature is missing, check the active app, plan, workspace policy and enabled tools.
 
-- **ChatGPT:** the instructions of a new project.
-- **Perplexity:** the instructions of a new Space.
-- **An AI app that takes skills** (Gemini’s Skills, ChatGPT’s business plans): the same text, or [ai-bio.zip](https://github.com/bmacbuilds/aibio-skill/releases/latest/download/ai-bio.zip).
+## Where a change goes
 
-Already set one up from an earlier version? Replace its instructions with this file, and delete the file attached to it.
+**Use the writing anywhere.** Stop at the draft if you only need the text. Read it for accuracy and remove anything you want to keep private.
 
-## How a change reaches your AI BIO
+**Manual AI BIO update.** Claim your own address or sign in first. Then ask the loaded skill to “Send it.” Paste the single JSON block into [Import update](https://aibio.site/account#import). Check your address and every change. Anything the update doesn’t name stays as it is. If the import fails, keep the original block, check the destination and review any conflicting text. Never paste an update into the public bio field.
 
-Say what you want (“Add my new podcast and feature it”). Your AI changes only that and picks the best way in it has:
+**Connected AI BIO.** Follow [AI BIO support](https://aibio.site/support) for available connections. Authorize the correct account. When a supported connection accepts a proposal, use its review link. If the result is unclear, check your draft before retrying. An accepted proposal still requires you to publish.
 
-- **Your AI BIO is connected to your AI app:** it sends the change and gives you a link to review it.
-- **You have an Ownbox:** it proposes each page on your Approvals.
-- **Anywhere else:** it gives you one small block to copy. Paste it at [aibio.site/account](https://aibio.site/account#import). Everything the change doesn’t name stays as it is.
+**Ownbox.** When you explicitly choose an Ownbox with the required document tools and the packaged page guide, review document proposals in Approvals. If it is unavailable, keep the text in chat.
 
-Every way ends the same: you see the change, and nothing is live until you publish it. The skill never does.
+## Troubleshooting
 
-It keeps private things private: no health, family, money, unannounced work, confidential clients or other people’s details. No account is needed to use the skill. Claim your AI BIO free at https://aibio.site.
+- A page is full or your account is at its limit. Keep the extra material in the draft or choose a related page to extend. Review the result before replacing anything.
+- Two places mention the same price. Specify the offer and the lines to change. Check every affected page.
+- You want to know what an unfamiliar customer will see. Compare the public page in a signed-out browser with a fresh, unpersonalized search. Record the sources and date. Your own chat can remember details a customer’s assistant cannot.
+- An assistant says a change is live. Check the public address and the review status. Drafts and invitations do not publish themselves.
