@@ -19,7 +19,12 @@ The instructions, in one plain text file: https://raw.githubusercontent.com/bmac
 
 If the assistant summarizes this page or can’t read the link, open that file yourself. Copy all of it into the chat and add a few facts about your work in the same message.
 
-Once the skill is loaded, type `/aibio` or ask in your own words. The instructions teach your assistant what the shortcut means in that chat. For installation and connected accounts, see [setup and publishing](./MORE.md).
+Once the skill is loaded, type `/aibio` or ask in your own words. The instructions teach your assistant what the shortcut means in that chat. To keep it installed, use one of these. For other apps and connected accounts, see [setup and publishing](./MORE.md).
+
+```text
+Claude Code:       /plugin install aibio --marketplace bmacbuilds/aibio-skill
+Other AI agents:   npx skills add bmacbuilds/aibio-skill
+```
 
 ## 🧠 How it helps you get found by AI
 
