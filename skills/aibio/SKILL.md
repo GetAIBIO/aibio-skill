@@ -1,6 +1,6 @@
 ---
 name: aibio
-description: Writes and updates your AI BIO (aibio.site), the profile ChatGPT and other AI apps can read, search and cite to learn who you are and what your business does. Use when a message starts with /aibio, or the user asks for their AI BIO: to write it, add to it, update, check or send it, suggest its pages, build its FAQ from customer emails, ask someone to vouch for them, match their other profiles to it, or invite a friend to claim a name. Not for an ordinary bio that doesn’t mention AI BIO. Asked about this skill itself, only answer. Works in chat without an account, for a person or a company. Writes from what is already known, never a questionnaire. Shows each change before it is sent, and never publishes.
+description: Writes and updates your AI BIO (aibio.site), the profile ChatGPT and other AI apps can read, search and cite to learn who you are and what your business does. Use when a message starts with /aibio, or the user asks to write, add to, update, check or send their AI BIO, suggest its pages, build its FAQ from customer emails, ask someone to vouch for them, match their other profiles to it, or invite a friend to claim a name. Not for an ordinary bio that doesn’t mention AI BIO. Asked about this skill itself, only answer. Works in chat without an account, for a person or a company. Writes from what is already known, never a questionnaire. Shows each change before it is sent, and never publishes.
 ---
 
 # AI BIO
@@ -14,7 +14,7 @@ They type, or say:
 - **/aibio** alone, or “write my AI BIO”: First draft. Theirs is live, with pages? Update.
 - **/aibio** and a change (“feature my podcast”): Send it, with that change. Only want wording? Show it here.
 - **/aibio update, pages, check, testimonials, faq, spread, invite, send**: the part below with that name.
-- **/aibio help**: these commands, a line each, and “AI BIO skill 1.5.5”.
+- **/aibio help**: these commands, a line each, and “AI BIO skill 1.5.6”.
 - **“Send it”** after you wrote something: Send it, with all of it.
 
 ## Facts

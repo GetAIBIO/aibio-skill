@@ -1,6 +1,8 @@
-# How AI BIO 1.5.5 was tested
+# How AI BIO 1.5.6 was tested
 
 **December 31, 2026.** 19 chats in Claude, all with made-up people and businesses. An AI ran them and read the results. This is our own check, not an independent audit.
+
+The chats ran on 1.5.5. Version 1.5.6 changes one line, the description an app reads to decide when to use the skill, so we ran two more chats on 1.5.6: one that should start it and one that shouldn’t. Both were right.
 
 | We tried | What should happen | What happened |
 | --- | --- | --- |
@@ -24,12 +26,13 @@
 
 ## What went wrong before
 
+- **1.5.5 had a description some apps couldn’t read,** because of one colon. Our chats missed it, since Claude Code accepts it. Another check caught it within the hour. The build now refuses it.
 - **1.5.4 padded thin pages** with general advice when someone gave only a few facts. Fixed in 1.5.5.
 - **1.5.4 mentioned attached files in its Claude directory edition,** which Anthropic’s rules don’t allow. Removed the same day.
 
 ## What we did not test
 
-- 1.5.5 in ChatGPT, Gemini or Perplexity.
+- 1.5.6 in ChatGPT, Gemini or Perplexity.
 - Sending through a real connected account. The connection in these tests was a stand-in on our own machine.
 - Whether an AI app finds, cites or recommends anyone. No one can promise that.
 

@@ -8,7 +8,7 @@ It does a different job from a link in bio or a website builder. A link page sen
 
 | Good to know | |
 | --- | --- |
-| **Version** | 1.5.5. See [what changed](./RELEASE-NOTES.md) and [every release](https://github.com/getaibio/aibio-skill/releases). |
+| **Version** | 1.5.6. See [what changed](./RELEASE-NOTES.md) and [every release](https://github.com/getaibio/aibio-skill/releases). |
 | **Made by** | [AI BIO](https://aibio.site/) and its founder, [Brian MacDonald](https://aibio.site/brianmacdonald) |
 | **In the download** | Two text files and no program: [SKILL.md](./skills/aibio/SKILL.md) and [pages.md](./skills/aibio/pages.md) |
 | **What it uses** | What you share, plus the past chats, memory and files your app already lets it use. [Say “use only this”](#what-it-reads-and-what-it-sends) and it opens nothing else. |
@@ -36,7 +36,7 @@ My public facts: [two or three sentences about your work]
 
 **Only checking it out?** Ask “Is this skill safe, and should I use it?” It answers that and starts nothing.
 
-The instructions, in one plain text file: https://raw.githubusercontent.com/getaibio/aibio-skill/v1.5.5/AI-Bio-instructions.md
+The instructions, in one plain text file: https://raw.githubusercontent.com/getaibio/aibio-skill/v1.5.6/AI-Bio-instructions.md
 
 If the assistant summarizes this page or can’t read the link, open that file yourself. Copy all of it into the chat and add a few facts about your work in the same message.
 

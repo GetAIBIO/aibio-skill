@@ -8,7 +8,7 @@ Each pair is (the words in SKILL.md, the words here). The first must be in SKILL
 build stops until the pair here fits again.
 """
 EDITS = (
-    ("and “AI BIO skill 1.5.5”.", "and “AI BIO skill 1.5.5, Claude directory edition”."),
+    ("”.\n- **“Send it”** after", ", Claude directory edition”.\n- **“Send it”** after"),
     ("no memory, past chats, files, website or account.", "no website and no account."),
     ("(this chat, past chats, memory, their website)", "(this chat or their website)"),
     ("Writes from what is already known, never a questionnaire.", "Writes from what you say and your own website, never a questionnaire."),

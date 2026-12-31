@@ -1,3 +1,7 @@
+# AI BIO 1.5.6
+
+- **It loads in every app again.** One colon in the description of 1.5.5 kept stricter apps from reading the skill. If you downloaded 1.5.5, please replace it. Everything new in 1.5.5 is in here too.
+
 # AI BIO 1.5.5
 
 - **Asking about the skill is just a question.** “Is this safe?” gets a fair answer, limits included. No draft, no lookup, no install. An ordinary bio that doesn’t mention AI BIO no longer calls for the skill either.

@@ -53,6 +53,8 @@ def check(front: dict[str, str], form: str) -> list[str]:
         bad.append(f"the skill's name must be its folder's, {SKILL.name}")
     if len(front.get("description", "")) > DESCRIPTION_MOST or re.search(r"[<>]", front.get("description", "")):
         bad.append(f"the description holds at most {DESCRIPTION_MOST} characters, and no angle brackets")
+    # Unquoted YAML: ": " or " #" in a value stops a strict reader, and the skill then doesn't load. 1.5.5 went out like that.
+    bad += [f"the front matter's {k} must not hold {x!r}" for k, v in front.items() for x in (": ", " #") if x in v]
     if len(form) > MOST:
         bad.append(f"{FORM.name} is {len(form)} characters, over the {MOST} it may be")
     bad += [f"the skill must say {m!r}" for m in MUST if m not in form]

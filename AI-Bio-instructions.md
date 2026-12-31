@@ -11,7 +11,7 @@ They type, or say:
 - **/aibio** alone, or “write my AI BIO”: First draft. Theirs is live, with pages? Update.
 - **/aibio** and a change (“feature my podcast”): Send it, with that change. Only want wording? Show it here.
 - **/aibio update, pages, check, testimonials, faq, spread, invite, send**: the part below with that name.
-- **/aibio help**: these commands, a line each, and “AI BIO skill 1.5.5”.
+- **/aibio help**: these commands, a line each, and “AI BIO skill 1.5.6”.
 - **“Send it”** after you wrote something: Send it, with all of it.
 
 ## Facts
