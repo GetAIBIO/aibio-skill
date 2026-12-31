@@ -6,20 +6,25 @@
 AI-Bio-instructions.md   the skill as one Markdown file, for ChatGPT, Gemini, Perplexity and any AI app without skills:
                          one opening line, then SKILL.md without its front matter. Pasted into a chat, or kept as a
                          project's, a Space's or a skill's instructions.
+packages/claude-directory/ the same skill as a plugin for Anthropic's directory, with the few edits their rules need (claude_directory.py).
 OUT/ai-bio.zip           the skill folder, for Claude's Customize, Skills, Upload (a release asset, never committed).
 
 There is one text, so the two can't disagree. It stays under 10,000 characters: smaller AI models lost track of the 23,000 it
-once was. Run this after any change to the skill, and commit AI-Bio-instructions.md. No dependencies.
+once was. Run this after any change to the skill, and commit AI-Bio-instructions.md and packages/. No dependencies.
 """
 import json
 import re
+import shutil
 import sys
 import zipfile
 from pathlib import Path
 
+import claude_directory
+
 HERE = Path(__file__).resolve().parent
 SKILL = HERE / "skills" / "aibio"
 FORM = HERE / "AI-Bio-instructions.md"
+LISTED = HERE / "packages" / "claude-directory"
 ACTIVATE = "Follow these AI BIO instructions now. If I asked for nothing else, write my AI BIO.\n\n"
 MOST = 10000             # characters
 DESCRIPTION_MOST = 1024  # characters: the Agent Skills specification
@@ -61,6 +66,29 @@ def check(front: dict[str, str], form: str) -> list[str]:
     return bad
 
 
+def listed() -> dict[str, str]:
+    """The files of the directory's edition, or why SKILL.md no longer fits it."""
+    text = (SKILL / "SKILL.md").read_text()
+    for now, new in claude_directory.EDITS:
+        if text.count(now) != 1:
+            raise SystemExit(f"claude_directory.py: these words are in SKILL.md {text.count(now)} times, not once: {now.strip()[:80]!r}")
+        text = text.replace(now, new)
+    if said := [n for n in claude_directory.NEVER if n.lower() in text.lower()]:
+        raise SystemExit(f"claude_directory.py: the directory's edition must not say {said}")
+    plugin = json.loads((HERE / ".claude-plugin" / "plugin.json").read_text())
+    plugin["description"] = ("Writes and updates your AI BIO, a profile at aibio.site with pages that answer what your customers ask and that AI apps can read, "
+                             "search and cite. Works from what you say and your own website. You approve every change.")
+    return {"skills/aibio/SKILL.md": text, ".claude-plugin/plugin.json": json.dumps(plugin, indent=2, ensure_ascii=False) + "\n",
+            "README.md": claude_directory.README, "LICENSE": (HERE / "LICENSE").read_text()}
+
+
+def write_listed() -> None:
+    for name, text in listed().items():
+        (LISTED / name).parent.mkdir(parents=True, exist_ok=True)
+        (LISTED / name).write_text(text)
+    shutil.copyfile(HERE / ".claude-plugin" / "icon.png", LISTED / ".claude-plugin" / "icon.png")
+
+
 def zip_to(out: Path) -> Path:
     out.mkdir(parents=True, exist_ok=True)
     path = out / "ai-bio.zip"
@@ -76,6 +104,7 @@ if __name__ == "__main__":
     if bad := check(front, form):
         raise SystemExit("\n".join(bad))
     FORM.write_text(form)
+    write_listed()
     print(f"wrote {FORM.name}, {len(form)} of {MOST} characters")
     if len(sys.argv) > 1:
         print("wrote", zip_to(Path(sys.argv[1])))

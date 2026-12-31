@@ -1,0 +1,22 @@
+{
+  "name": "aibio",
+  "displayName": "AI BIO",
+  "description": "Writes and updates your AI BIO, a profile at aibio.site with pages that answer what your customers ask and that AI apps can read, search and cite. Works from what you say and your own website. You approve every change.",
+  "version": "1.5.4",
+  "author": {
+    "name": "AI BIO",
+    "url": "https://github.com/getaibio"
+  },
+  "homepage": "https://aibio.site",
+  "repository": "https://github.com/getaibio/aibio-skill",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "ai-bio",
+    "personal-brand",
+    "ai-visibility",
+    "bio-writer",
+    "knowledge-base",
+    "claude-skills"
+  ]
+}

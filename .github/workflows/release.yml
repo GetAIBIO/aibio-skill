@@ -37,7 +37,7 @@ jobs:
           V: ${{ steps.v.outputs.version }}
         run: |
           python3 build.py dist
-          git diff --exit-code AI-Bio-instructions.md || { echo "AI-Bio-instructions.md is not the build of this commit"; exit 1; }
+          git diff --exit-code AI-Bio-instructions.md packages || { echo "AI-Bio-instructions.md or packages/ is not the build of this commit"; exit 1; }
           cp dist/ai-bio.zip "dist/ai-bio-$V.zip"
           cp AI-Bio-instructions.md dist/
           awk -v h="# AI BIO $V" '$0 == h {on = 1; next} on && /^# / {exit} on' RELEASE-NOTES.md | sed '/./,$!d' > notes.md
