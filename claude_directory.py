@@ -1,7 +1,7 @@
 """The edition of the skill for Anthropic's plugin directory, written by build.py into packages/claude-directory/. Never edit that folder.
 
 Their policy (support.claude.com, Software Directory Policy, October 27, 2026) says software must not query Claude's memory or
-chat history (1.G) or pull instructions from outside (2.F), and must do just what it says (2.B). So this edition works from what the
+chat history or uploaded files (1.G), or pull instructions from outside (2.F), and must do just what it says (2.B). So this edition works from what the
 person says and their own website, offers no schedule, and leaves out the Ownbox part with its extra file. All else is SKILL.md, word for word.
 
 Each pair is (the words in SKILL.md, the words here). The first must be in SKILL.md exactly once: change them there, and the
@@ -13,10 +13,10 @@ EDITS = (
     ("or the user asks for their AI BIO or a bio, wants", "or the user asks for their AI BIO, wants"),
     ("Writes from what is already known, never a questionnaire.", "Writes from what you say and your own website, never a questionnaire."),
     ("- Use this chat, past chats, memories, what they attached, their website and their live page.",
-     "- Use what they say, paste or attach in this chat, their website and their live page."),
+     "- Use what they say or paste in this chat, their website and their live page."),
     ("**Gather first, without asking.** Use all you remember. If you can search past chats, search for each: their business; offers and prices; "
      "how they work; results; their story; talks, articles, awards; launches. Read their website, if you can, and `get_my_ai_bio` if connected.",
-     "**Start from what they give you:** this chat, what they attached, and their website, if you can open it. Connected? Call `get_my_ai_bio`."),
+     "**Start from what they give you:** this chat and their website, if you can open it. Connected? Call `get_my_ai_bio`."),
     ("Know nothing? Ask in one line who they are and what they sell. Little? Write it, then ask for the one thing that helps most.",
      "Nothing to write from? Ask once, in one line: who they are, what they sell, its price and their website. Little? Write it, then ask for the one "
      "thing that helps most: prices, results, how they work, their story or their talks."),
@@ -33,7 +33,7 @@ EDITS = (
      "Answer: “It’s waiting on your Approvals.”\n\n", ""),
 )
 # What the edition may not say, whatever SKILL.md becomes.
-NEVER = ("memor", "remember", "past chat", "chat history", "schedule", "every month", "pages.md", "Ownbox", "github", "AI Brain")
+NEVER = ("memor", "remember", "past chat", "chat history", "schedule", "attach", "every month", "pages.md", "Ownbox", "github", "AI Brain")
 
 README = """# AI BIO
 
