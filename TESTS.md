@@ -24,10 +24,14 @@ The chats ran on 1.5.5. Version 1.5.6 changes one line, the description an app r
 | Two facts, in the Claude directory edition | A short page without filler. | Right. |
 | A price change, in the Claude directory edition | One valid block with just that change. | Right. |
 
+## What still isn’t right
+
+- **From a link, a page can still pick up general advice.** After the release we gave Claude this repository’s link in two fresh chats, with three facts each. Both followed the instructions and sent nothing. One added a few lines about what to ask before booking. The app read a summary of the file, not the file itself. Pasting the full text works better.
+
 ## What went wrong before
 
 - **1.5.5 had a description some apps couldn’t read,** because of one colon. Our chats missed it, since Claude Code accepts it. Another check caught it within the hour. The build now refuses it.
-- **1.5.4 padded thin pages** with general advice when someone gave only a few facts. Fixed in 1.5.5.
+- **1.5.4 padded thin pages** with general advice when someone gave only a few facts. Fixed in 1.5.5 for pasted and installed copies.
 - **1.5.4 mentioned attached files in its Claude directory edition,** which Anthropic’s rules don’t allow. Removed the same day.
 
 ## What we did not test
