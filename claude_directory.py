@@ -8,29 +8,28 @@ Each pair is (the words in SKILL.md, the words here). The first must be in SKILL
 build stops until the pair here fits again.
 """
 EDITS = (
-    # Longer than 1.5.4 has it, since this edition starts from fewer facts.
-    ("each 100 to 300 words.", "each 100 to 300 words; few facts make a short page, never padded with advice or suggestions."),
-    ("or the user asks for their AI BIO or a bio, wants", "or the user asks for their AI BIO, wants"),
+    ("and “AI BIO skill 1.5.5”.", "and “AI BIO skill 1.5.5, Claude directory edition”."),
+    ("no memory, past chats, files, website or account.", "no website and no account."),
+    ("(this chat, past chats, memory, their website)", "(this chat or their website)"),
     ("Writes from what is already known, never a questionnaire.", "Writes from what you say and your own website, never a questionnaire."),
     ("- Use this chat, past chats, memories, what they attached, their website and their live page.",
      "- Use what they say or paste in this chat, their website and their live page."),
-    ("**Gather first, without asking.** Use all you remember. If you can search past chats, search for each: their business; offers and prices; "
-     "how they work; results; their story; talks, articles, awards; launches. Read their website, if you can, and `get_my_ai_bio` if connected.",
+    ("**Gather first, without asking.** Use all you remember. If you can search past chats, search for each: business; offers and prices; "
+     "how they work; results; story; talks, articles, awards; launches. Read their website, if you can, and `get_my_ai_bio` if connected.",
      "**Start from what they give you:** this chat and their website, if you can open it. Connected? Call `get_my_ai_bio`."),
-    ("Know nothing? Ask in one line who they are and what they sell. Little? Write it, then ask for the one thing that helps most.",
+    ("Know nothing? Ask in one line who they are and what they sell. Little? Write it, then ask for the one thing that helps.",
      "Nothing to write from? Ask once, in one line: who they are, what they sell, its price and their website. Little? Write it, then ask for the one "
      "thing that helps most: prices, results, how they work, their story or their talks."),
     ("When they ask what is new, or on a schedule:", "When they ask to bring it up to date:"),
     ("2. Gather again, and keep only news:", "2. Ask what has changed, look at their website if you can open it, and keep only news:"),
     ("Ask “Send it?”, always on a schedule. No news?", "Ask “Send it?” No news?"),
     ("\n**Offer it once,** after their first AI BIO is sent: “Want me to check every month for what’s new?” On yes, schedule “/aibio update: show me "
-     "what is new and public about me, and ask before sending.” This app can’t? “Type /aibio update any time.”\n", ""),
+     "what is new and public, and ask before sending.” Can’t? “Type /aibio update any time.”\n", ""),
     ("Say what you know about them, and from where: this chat, memory or one web search. Compare",
      "Search the web once for them, and say what it shows and where. Can’t search? Say so, and use this chat. Compare"),
     ("with its `review_url`, and after a first AI BIO, the monthly offer. Refused?", "with its `review_url`. Refused?"),
     (" The first time `get_change_status` says it is live, offer Invite once.", ""),
-    ("**3. Your tool proposes documents for their AI Brain** (an Ownbox): follow `pages.md`, if it is here. Propose each page as its own document. "
-     "Answer: “It’s waiting on your Approvals.”\n\n", ""),
+    ("**3. Your tool proposes documents for their AI Brain** (an Ownbox): follow `pages.md`, if it is here.\n\n", ""),
 )
 # What the edition may not say, whatever SKILL.md becomes.
 NEVER = ("memor", "remember", "past chat", "chat history", "schedule", "attach", "every month", "pages.md", "Ownbox", "github", "AI Brain")

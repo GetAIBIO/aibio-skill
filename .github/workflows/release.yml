@@ -1,24 +1,40 @@
-name: Release
+name: Check and release
 
-# When a push to main carries a new version (.claude-plugin/plugin.json), GitHub tags it v<version> and publishes its
-# release, built from that exact commit: ai-bio.zip, ai-bio-<version>.zip and AI-Bio-instructions.md, with that
-# version's notes from RELEASE-NOTES.md. A version that already has its release is left alone.
-# It builds and attaches files from this repository and sends nothing anywhere else.
+# Every push and pull request is checked: the files are the build of that commit, and the packages hold what they should.
+# When a push to main also carries a new version (.claude-plugin/plugin.json) and passes, GitHub tags it v<version> and publishes its
+# release, built from that exact commit, with that version's notes from RELEASE-NOTES.md. A version that already has its release is
+# left alone. It attaches files from this repository and sends nothing anywhere else.
 on:
   push:
     branches: [main]
+  pull_request:
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
-  release:
+  check:
     runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Build it, and see that nothing committed differs from the build
+        run: |
+          python3 build.py dist
+          git diff
+          [ -z "$(git status --porcelain)" ] || { git status --short; echo "Not the build of this commit: run python3 build.py"; exit 1; }
+
+  release:
+    needs: check
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
     env:
       GH_TOKEN: ${{ github.token }}
       GH_REPO: ${{ github.repository }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - name: Is this version new?
         id: v
@@ -37,9 +53,9 @@ jobs:
           V: ${{ steps.v.outputs.version }}
         run: |
           python3 build.py dist
-          git diff --exit-code AI-Bio-instructions.md packages || { echo "AI-Bio-instructions.md or packages/ is not the build of this commit"; exit 1; }
           cp dist/ai-bio.zip "dist/ai-bio-$V.zip"
           cp AI-Bio-instructions.md dist/
+          (cd dist && sha256sum ai-bio.zip "ai-bio-$V.zip" AI-Bio-instructions.md > SHA256SUMS.txt)
           awk -v h="# AI BIO $V" '$0 == h {on = 1; next} on && /^# / {exit} on' RELEASE-NOTES.md | sed '/./,$!d' > notes.md
           [ -s notes.md ] || { echo "RELEASE-NOTES.md has no section \"# AI BIO $V\""; exit 1; }
           printf '\nClaim your AI BIO at https://aibio.site\n' >> notes.md
@@ -49,5 +65,5 @@ jobs:
         env:
           V: ${{ steps.v.outputs.version }}
         run: |
-          gh release create "v$V" dist/ai-bio.zip "dist/ai-bio-$V.zip" dist/AI-Bio-instructions.md \
+          gh release create "v$V" dist/ai-bio.zip "dist/ai-bio-$V.zip" dist/AI-Bio-instructions.md dist/SHA256SUMS.txt \
             --target "$GITHUB_SHA" --title "AI BIO $V" --notes-file notes.md --latest

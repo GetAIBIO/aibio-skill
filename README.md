@@ -1,10 +1,19 @@
 # AI BIO Skill for ChatGPT and Claude
 
-**Get found and recommended when customers ask ChatGPT.** The AI BIO skill is a free AI visibility tool for people and small companies. It suggests the questions your customers ask AI assistants, writes a page that answers each one from facts your assistant already knows, checks what AI says about you, and keeps your information current. [AI BIO](https://aibio.site/) publishes those pages in forms AI assistants can search, read and cite, so a customer’s question can lead to you.
+**What would a customer ask ChatGPT before they hire you?** The AI BIO skill is a free AI visibility tool for people and small companies. It suggests the questions your customers ask AI assistants, writes a page that answers each one from facts about your work, checks what AI says about you, and keeps your information current. [AI BIO](https://aibio.site/) publishes those pages in forms AI assistants can search, read and cite, so a customer’s question can lead to you.
 
 It does a different job from a link in bio or a website builder. A link page sends people somewhere else. AI BIO gives an AI assistant the answer itself, on a page of its own, with a source to cite and a way to reach you.
 
-**Free and open source.** Draft in the AI assistant you already use, without an AI BIO account or installation.
+**Free and open source.** Draft in the AI assistant you already use, without an AI BIO account or installation. You review every draft, and only you publish.
+
+| Good to know | |
+| --- | --- |
+| **Version** | 1.5.5. See [what changed](./RELEASE-NOTES.md) and [every release](https://github.com/getaibio/aibio-skill/releases). |
+| **Made by** | [AI BIO](https://aibio.site/) and its founder, [Brian MacDonald](https://aibio.site/brianmacdonald) |
+| **In the download** | Two text files and no program: [SKILL.md](./skills/aibio/SKILL.md) and [pages.md](./skills/aibio/pages.md) |
+| **What it uses** | What you share, plus the past chats, memory and files your app already lets it use. [Say “use only this”](#what-it-reads-and-what-it-sends) and it opens nothing else. |
+| **How it was tested** | [Dated results, with what went wrong](./TESTS.md) |
+| **Privacy, help, security** | [Privacy policy](https://aibio.site/privacy) · [Support](https://aibio.site/support) · [Report a security problem](./SECURITY.md) |
 
 ## 🚀 Try it in a chat
 
@@ -15,7 +24,19 @@ Start the AI BIO skill from https://github.com/getaibio/aibio-skill
 Read the linked instructions. Use /aibio to draft my bio and pages from the professional facts I’ve shared. Show me the draft here.
 ```
 
-The instructions, in one plain text file: https://raw.githubusercontent.com/getaibio/aibio-skill/v1.5.4/AI-Bio-instructions.md
+**Want to try it with nothing but a few public facts?** Paste this instead.
+
+```text
+Read https://github.com/getaibio/aibio-skill and the instructions linked there. If you can’t read both, tell me.
+Use only the public facts below to draft one answer to a question a customer would ask before hiring me.
+Show it here and flag anything I should confirm. Don’t use past chats, connect an account, install or send anything.
+
+My public facts: [two or three sentences about your work]
+```
+
+**Only checking it out?** Ask “Is this skill safe, and should I use it?” It answers that and starts nothing.
+
+The instructions, in one plain text file: https://raw.githubusercontent.com/getaibio/aibio-skill/v1.5.5/AI-Bio-instructions.md
 
 If the assistant summarizes this page or can’t read the link, open that file yourself. Copy all of it into the chat and add a few facts about your work in the same message.
 
@@ -32,7 +53,7 @@ A customer rarely asks an assistant for your name. They ask a question, such as 
 
 | What happens | How it works |
 | --- | --- |
-| **Your knowledge becomes answers** | The skill gathers what your assistant knows from your chats, files and website. It turns those facts into pages about what customers ask before they buy, such as prices, process, results and fit. |
+| **Your knowledge becomes answers** | The skill gathers what your assistant can already see: this chat, and past chats, memory, files and your website where your app allows it. It turns those facts into pages about what customers ask before they buy, such as prices, process, results and fit. |
 | **Every answer can stand alone** | Each page covers one question. Its first sentence gives the answer and names you, so it still makes sense when an assistant quotes only that line. |
 | **Every page has its own address** | An assistant can cite the exact answer. [See a live example](https://aibio.site/brianmacdonald/how-to-get-recommended-by-chatgpt). |
 | **Machines get their own versions** | AI BIO publishes each profile as a web page with schema.org data, as [Markdown](https://aibio.site/brianmacdonald.md), as [JSON](https://aibio.site/brianmacdonald/profile.json) and with its own [llms.txt](https://aibio.site/brianmacdonald/llms.txt). |
@@ -53,25 +74,23 @@ A headline, a bio of up to 300 characters, a main button, your links and up to f
 /aibio I’m Maya Brooks. I coach first-time managers online. My program runs for 12 weeks with one private call a week. In the first session we rehearse a difficult conversation and write its opening two sentences. I offer a free 15-minute fit call. Draft a bio and one page about that first session.
 ```
 
-### One possible complete draft
+### What comes back, in short
 
-> **Maya Brooks**
+> **Maya Brooks · Online coaching for first-time managers**
 >
-> I coach first-time managers who need to have difficult conversations with their teams. My 12-week program takes place online.
+> I’m Maya Brooks. I coach first-time managers online, in a 12-week program with one private call a week.
 >
-> **What happens in the first session?**
+> **Will I actually practice the conversation in my first session?**
 >
-> In our first private call, we rehearse a difficult conversation and write the first two sentences you’ll use to open it.
+> Yes. In your first private session with Maya Brooks, you rehearse a difficult conversation and write its opening two sentences.
 >
-> We meet one on one every week for 12 weeks.
+> The program runs online for 12 weeks, with one private call each week. Maya also offers a free 15-minute fit call.
 >
-> If you’re deciding whether the program fits, I offer a free 15-minute call.
->
-> **For your review** — Would you like to add a booking link?
->
-> Say “Send it” or tell me what to change.
+> **For your review, not for the page.** Everything came from this chat. You gave no booking link, so there is no button yet. What is its address?
 
-Try a follow-up in the same chat. “Change the fit call to 20 minutes everywhere it appears. Keep the weekly coaching schedule as written.”
+The page is short because the facts are few. The skill leaves out what it doesn’t know and doesn’t pad.
+
+Now try a change in the same chat. “The fit call is now 20 minutes.” Check three things yourself: that one number changed, the 12 weeks stayed, and the missing booking link is still a question and not a guess.
 
 ## 🧰 Commands
 
@@ -102,6 +121,25 @@ The draft is yours to use anywhere. To give AI assistants a source they can find
 
 Check the destination and every change. **Only you publish.** The skill never publishes your draft, sends invitations or posts to social media.
 
+## 🔒 What it reads and what it sends
+
+**It reads what your app already lets it read.** The skill gives your assistant no new access. By default it uses this chat, past chats, memory, files you attached and your website, because a draft made from all of them misses less. Your app’s own settings decide which of those it can reach. After a first draft, a short private note tells you where the facts came from.
+
+**Say “use only this”** and it opens nothing else: no memory, past chats, files, website or account.
+
+**It sends nothing by itself.** In an ordinary chat, you copy the change and paste it at AI BIO. If you connected AI BIO, it shows you the change and says where it is going before it sends, unless you already said “send”. The change goes to your private draft. It never claims a name you haven’t said yes to, and it can’t publish.
+
+**There are two editions, made from one text.**
+
+| | This one | [Claude directory edition](./packages/claude-directory) |
+| --- | --- | --- |
+| **For** | ChatGPT, Claude and any other AI app | Anthropic’s plugin directory |
+| **Works from** | This chat, past chats, memory, files and your website | This chat and your website |
+| **Monthly check for news** | Offered once, only if you want it | No |
+| **Asks before it sends, and never publishes** | Yes | Yes |
+
+`/aibio help` tells you the version and edition you have.
+
 ## 🔎 Common questions
 
 **Is AI BIO a link in bio or a website builder?** It can hold your links and be your website. Its main job is different. It organizes what you know into answers that people and AI assistants can search, read and cite, and it keeps those answers current through changes you approve.
@@ -114,7 +152,7 @@ Check the destination and every change. **Only you publish.** The skill never pu
 
 **Which AI apps can I use?** Try the chat instructions in ChatGPT, Claude or another assistant that accepts long text. Link reading, memory, tools and installed commands vary by app and account. If a link fails, paste the instructions.
 
-**What can the assistant see?** It can work with what you share and what your app makes available. If you want a narrower draft, say “Use only the text below.” Remove confidential details from examples and check names, prices, links and permissions before sharing.
+**What can the assistant see?** It can work with what you share and what your app makes available. For a narrower draft, say “Use only this.” Remove confidential details from examples and check names, prices, links and permissions before sharing.
 
 **Will ChatGPT recommend me?** No one can guarantee that. Each AI app decides what it finds, cites and recommends. AI BIO gives it clear, current pages to work from. The check command tells you what your own assistant knows. Other people may get different answers.
 
@@ -130,7 +168,9 @@ python3 build.py dist
 
 Commit the regenerated instructions with the source. Keep the generated ZIP out of Git. See [release notes](./RELEASE-NOTES.md) and [downloads](https://github.com/getaibio/aibio-skill/releases).
 
-Found a problem? [Open an issue](https://github.com/getaibio/aibio-skill/issues) with the app, version, a fictional input and the result you expected. Please leave customer data out of reports. Pull requests are welcome.
+Every push and pull request is checked, and each release carries `SHA256SUMS.txt`, so you can confirm your copy.
+
+Found a problem? [Open an issue](https://github.com/getaibio/aibio-skill/issues) with the app, version, a fictional input and the result you expected. Please leave customer data out of reports, and send anything about security [privately](./SECURITY.md). Pull requests are welcome.
 
 See the other [free AI skills from AI BIO](https://aibio.site/skills).
 

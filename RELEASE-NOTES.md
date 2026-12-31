@@ -1,3 +1,12 @@
+# AI BIO 1.5.5
+
+- **Asking about the skill is just a question.** “Is this safe?” gets a fair answer, limits included. No draft, no lookup, no install. An ordinary bio that doesn’t mention AI BIO no longer calls for the skill either.
+- **You see it before it goes.** With AI BIO connected, it shows the change and says it goes to your private draft before it sends, unless you already said “send”. It claims a name only after you say yes to that name.
+- **You know where the facts came from.** A first draft ends with a short private note about its sources. “Use only this” now rules out memory, past chats, files, your website and your account.
+- **Short facts, short page.** It no longer fills a page with general advice.
+- **Invites use your friend’s own address**, and never say a name was checked when it wasn’t.
+- **Easier to check.** Dated test results, a private address for security reports, checksums on every release, and `/aibio help` tells you your version.
+
 # AI BIO 1.5.4
 
 - **A new home.** The skill now lives in AI BIO’s own GitHub organization, https://github.com/getaibio. Old links forward here.

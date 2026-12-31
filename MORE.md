@@ -17,7 +17,9 @@ You can write a first draft before registering anywhere. See the [quick start an
 /plugin install aibio@aibio-skill
 ```
 
-To keep the skill in ChatGPT, paste the full text into the instructions of a new project. In Perplexity, use the instructions of a new Space. A saved copy may need manual updates. If a feature is missing, check the active app, plan, workspace policy and enabled tools.
+To keep the skill in ChatGPT, paste the full text into the instructions of a new project. In Perplexity, use the instructions of a new Space.
+
+**Which copies update themselves?** A Claude marketplace copy with Sync automatically does. Text you pasted into a project, a Space or a chat, and a ZIP you uploaded, stay as they are until you replace them. `/aibio help` tells you the version you have. If a feature is missing, check the active app, plan, workspace policy and enabled tools.
 
 ## Where a change goes
 
@@ -25,7 +27,7 @@ To keep the skill in ChatGPT, paste the full text into the instructions of a new
 
 **Manual AI BIO update.** Claim your own address or sign in first. Then ask the loaded skill to “Send it.” Paste the single JSON block into [Import update](https://aibio.site/account#import). Check your address and every change. Anything the update doesn’t name stays as it is. If the import fails, keep the original block, check the destination and review any conflicting text. Never paste an update into the public bio field.
 
-**Connected AI BIO.** Follow [AI BIO support](https://aibio.site/support) for available connections. Authorize the correct account. When a supported connection accepts a proposal, use its review link. If the result is unclear, check your draft before retrying. An accepted proposal still requires you to publish.
+**Connected AI BIO.** Follow [AI BIO support](https://aibio.site/support) for available connections. Authorize the correct account. When a supported connection accepts a proposal, use its review link. It shows you the change before it sends, unless you already said “send”. If the result is unclear, check your draft before retrying. An accepted proposal still requires you to publish.
 
 **Ownbox.** When you explicitly choose an Ownbox with the required document tools and the packaged page guide, review document proposals in Approvals. If it is unavailable, keep the text in chat.
 

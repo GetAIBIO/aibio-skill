@@ -31,7 +31,7 @@ DESCRIPTION_MOST = 1024  # characters: the Agent Skills specification
 FIELDS = {"name", "description"}  # the only front matter Claude's Skills upload takes from us
 # What the skill must say: each is a way in, or the person's part in it.
 MUST = ("propose_change", "get_my_ai_bio", "enabled_ops", "source_rev", "https://aibio.site/account#import",
-        "ai_bio_change", "at most 300 characters", "Only they publish", "`limits`", "Never name a plan", "4,000 characters")
+        "ai_bio_change", "at most 300 characters", "Only they publish", "`limits`", "Never bring up AI BIO’s plans", "4,000 characters", "Asked about this skill")
 # What no file here may tell anyone: updates don't go by email (Brian, 12-20), and the AI never saves or publishes.
 # pages.md keeps the older "AI Bio" for now: release 1.4.5 can read it from this address, so it stays letter for letter as it was.
 NEVER = ("publish@", "save_draft", "mcp.aibio.site", "AI Bio", "raw.githubusercontent.com/getaibio/aibio-skill/main",
@@ -61,7 +61,11 @@ def check(front: dict[str, str], form: str) -> list[str]:
     links = re.findall(r"aibio-skill/([^/\s]+)/AI-Bio-instructions\.md", (HERE / "README.md").read_text())
     if links != [f"v{version}"]:
         bad.append(f"README.md must link v{version}/AI-Bio-instructions.md once, not {links}")
-    for f in (*sorted(SKILL.iterdir()), HERE / "README.md", HERE / "MORE.md"):
+    if f"AI BIO skill {version}”" not in form:
+        bad.append(f"/aibio help must name this version, {version}")
+    if sorted(f.name for f in SKILL.iterdir()) != ["SKILL.md", "pages.md"]:
+        bad.append("the skill is SKILL.md and pages.md, and nothing else")
+    for f in (*sorted(SKILL.iterdir()), HERE / "README.md", HERE / "MORE.md", HERE / "SECURITY.md"):
         bad += [f"{f.relative_to(HERE)} must not say {n!r}" for n in NEVER if n in f.read_text() and (n, f.name) != ("AI Bio", "pages.md")]
     return bad
 
@@ -92,9 +96,12 @@ def write_listed() -> None:
 def zip_to(out: Path) -> Path:
     out.mkdir(parents=True, exist_ok=True)
     path = out / "ai-bio.zip"
-    with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as z:
+    with zipfile.ZipFile(path, "w", zipfile.ZIP_STORED) as z:
         for f in sorted(SKILL.iterdir()):
-            z.write(f, f"{SKILL.name}/{f.name}")
+            # Stored, with one fixed time and mode, so the same source always makes the same ZIP and anyone can check its SHA-256.
+            entry = zipfile.ZipInfo(f"{SKILL.name}/{f.name}", (2026, 1, 1, 0, 0, 0))
+            entry.create_system, entry.external_attr = 3, 0o644 << 16
+            z.writestr(entry, f.read_bytes())
     return path
 
 
