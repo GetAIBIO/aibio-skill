@@ -80,7 +80,7 @@ The skill is a set of instructions. It collects nothing and sends nothing by its
 
 ## If something goes wrong
 
-- **The skill didn’t start:** type `/aibio help`. Claude may show the command as `/aibio:aibio`.
+- **The skill didn’t start:** type `/aibio help`. Claude may show the command as `/getaibio:aibio`.
 - **The update wasn’t accepted:** copy the whole block again and check that it holds your own name at aibio.site.
 - **The draft is thin:** paste your website’s text, your prices or an existing bio, and ask again.
 
