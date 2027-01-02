@@ -82,9 +82,10 @@ def listed() -> dict[str, str]:
     if said := [n for n in claude_directory.NEVER if n.lower() in text.lower()]:
         raise SystemExit(f"claude_directory.py: the directory's edition must not say {said}")
     plugin = json.loads((HERE / ".claude-plugin" / "plugin.json").read_text())
-    # The directory's look-alike check refuses "aibio" and the author "AI BIO" as too close to a connector named "allo" (2027-01-02).
-    # People still see displayName, AI BIO, and the skill is still aibio. Never change this name once the listing is live.
+    # The directory's look-alike check refuses "aibio", and "AI BIO" alone as author or display name, as too close to a connector named
+    # "allo" (2027-01-02). The skill is still aibio. Never change "name" once the listing is live.
     plugin["name"], plugin["author"]["name"] = "getaibio", "AI BIO (aibio.site)"
+    plugin["displayName"] = "AI BIO Profile"
     plugin["description"] = ("Writes and updates your AI BIO, a profile at aibio.site with pages that answer what your customers ask and that AI apps can read, "
                              "search and cite. Works from what you say and your own website. You approve every change.")
     return {"skills/aibio/SKILL.md": text, ".claude-plugin/plugin.json": json.dumps(plugin, indent=2, ensure_ascii=False) + "\n",
